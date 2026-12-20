@@ -4,7 +4,9 @@
 import json, os, re, html, shutil, hashlib
 from urllib.parse import quote
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
+_HERE = os.path.dirname(os.path.abspath(__file__))
+# the script runs both from the repository root and from scripts/
+ROOT = _HERE if os.path.isdir(os.path.join(_HERE, 'site')) else os.path.dirname(_HERE)
 SITE = os.path.join(ROOT, 'site')
 DATA = json.load(open(os.path.join(SITE, 'data', 'products.json'), encoding='utf-8'))
 P = DATA['products']
