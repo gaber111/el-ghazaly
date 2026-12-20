@@ -1,0 +1,20 @@
+# Copy to .dev.vars and fill in your own values. Never commit .dev.vars.
+# In production these are Cloudflare Pages secrets (Settings → Environment variables).
+
+UPSTREAM=https://script.google.com/macros/s/REPLACE_WITH_YOUR_DEPLOYMENT_ID/exec
+ORDER_TOKEN=replace-with-a-shared-order-token
+
+# operator key: order sweep, reports, deletes, moderation
+SYNC_KEY=sk_replace_me
+
+# moderation-only key: read the review queue, approve / hide / reply / delete
+REVIEW_KEY=rv_replace_me
+
+# Web Push (VAPID). Generate once and keep — rotating invalidates every subscription.
+# VAPID_PUBLIC is the base64url uncompressed public key.
+VAPID_PUBLIC=replace_with_base64url_public_key
+# VAPID_PRIVATE is the private JWK as a single-line JSON string.
+VAPID_PRIVATE={"kty":"EC","crv":"P-256","x":"...","y":"...","d":"..."}
+
+# token for the admin dashboard's own new-order push endpoint
+ADMIN_PUSH_TOKEN=replace_me

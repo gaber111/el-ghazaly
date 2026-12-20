@@ -1,0 +1,25 @@
+# build output — regenerate with: python3 scripts/gen_site.py
+site/*.html
+site/p/
+site/sitemap.xml
+site/robots.txt
+
+# secrets and local environment
+.dev.vars
+.env
+.env.*
+!.env.example
+.cf_token
+*.pem
+*.key
+
+# dependencies and tooling
+node_modules/
+__pycache__/
+*.pyc
+.wrangler/
+
+# local scratch
+tmp/
+*.log
+.DS_Store
