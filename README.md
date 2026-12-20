@@ -5,6 +5,7 @@ Arabic-first, right-to-left, cash on delivery, no customer accounts — built to
 phone and to look like a real shop rather than a template.
 
 **Live:** https://el-ghazaly.pages.dev
+**Admin dashboard:** https://github.com/gaber111/el-ghazaly-admin
 
 ---
 
